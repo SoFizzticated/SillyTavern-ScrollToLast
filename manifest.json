@@ -1,0 +1,13 @@
+{
+    "display_name": "Scroll To Last",
+    "loading_order": 100,
+    "js": "index.js",
+    "css": "style.css",
+    "author": "SoFizzticated",
+    "version": "1.0.0",
+    "description": "Scrolls to the last user/AI message (start, middle, or end) when a chat loads or on demand from the wand menu.",
+    "homePage": "https://github.com/SoFizzticated/SillyTavern-ScrollToLast",
+    "auto_update": true,
+    "requires": [],
+    "optional": []
+}

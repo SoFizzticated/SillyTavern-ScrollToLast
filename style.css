@@ -1,0 +1,19 @@
+/*
+ * ScrollToLast styles.
+ *
+ * Intentionally minimal. The wand button and settings drawer reuse
+ * SillyTavern's own component classes so they inherit the active theme
+ * (including MoonlitEchoes). We only add a little breathing room inside our
+ * settings drawer and never restyle core chat elements (#chat, .mes, etc.),
+ * to avoid colliding with themes.
+ */
+
+#scrollToLast_settings .inline-drawer-content {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#scrollToLast_settings .inline-drawer-content select {
+    margin-bottom: 5px;
+}
